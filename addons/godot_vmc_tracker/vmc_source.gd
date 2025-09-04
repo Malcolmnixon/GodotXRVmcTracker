@@ -7,7 +7,6 @@ extends Object
 ## This script processes VMC packets into XRFaceTracker and XRBodyTracker data
 ## for driving avatars.
 
-
 ## Enumeration of position modes
 enum PositionMode {
 	FREE,			## Free movement
@@ -122,6 +121,8 @@ func _on_osc_packet(data : Array) -> void:
 			"/VMC/Ext/Bone/Pos":
 				_on_vmc_ext_bone_pos(entry)
 			"/VMC/Ext/Blend/Val":
+				# Don't check signal validity, just send it and let vmc_face_animation handle it
+				VmcPlugin.face_animation_osc.emit(entry[1], entry[2])
 				_on_vmc_ext_blend_val(entry)
 
 	# Process new joint data
