@@ -1,6 +1,5 @@
 extends Node
 
-
 ## VMC Plugin Node
 ##
 ## This node provides a VMC tracker as a plugin autoload singleton.
@@ -9,6 +8,8 @@ extends Node
 # Tracker source
 var _source : VMCSource
 
+# Face signal
+signal face_animation_osc(animation_name, value)
 
 # On entering the scene-tree, construct the tracker source and start listening
 # for incoming packets.

@@ -1,3 +1,6 @@
+# 1.4.0
+- Face animations no longer dependent on set blend shape names
+
 # 1.3.0
 - Fix default port
 

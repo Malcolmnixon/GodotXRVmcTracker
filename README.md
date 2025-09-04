@@ -67,6 +67,11 @@ Note that the Body Tracker name should match the Body Tracker Name specified in 
 
 ### Face Driving
 
+The face is driven using a `VmcFaceAnimation` node. Assign the `Anim Player` in the Inspector to the `AnimationPlayer` node that was imported with your VRM model. If you do not see the AnimationPlayer, right click on your imported VRM model and check the `Editable Children` option.
+
+![VmcFaceAnimation](/docs/vmcfaceanimation.png)
+
+The previous method of driving faces is still supported, but does not work with all VRM models. VRoid Studio models are known to not be compatible with it.
 The face is driven using an [XRFaceModifier3D](https://docs.godotengine.org/en/latest/classes/class_xrfacemodifier3d.html) node configured to drive the facial blendshapes of the character:
 
 ![XRFaceModifier3D](/docs/xrfacemodifier3d.png)
